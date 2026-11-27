@@ -8,13 +8,14 @@ export const APP_NAME = 'PickPoint';
 // بيانات مشروع Firebase (من Firebase Console > Project settings > Your apps > Web app)
 // لو سبتها فاضية، التطبيق هيشتغل في "الوضع المحلي": البيانات بتتحفظ في المتصفح بس،
 // وينفع تجرّب بيه على اللاب بتابين (واحد سواق وواحد راكب) من غير إنترنت.
-export const FIREBASE_CONFIG = {
-  apiKey: '',
-  authDomain: '',
-  projectId: '',
-  storageBucket: '',
-  messagingSenderId: '',
-  appId: '',
+const firebaseConfig = {
+  apiKey: "AIzaSyCE4ugtemwxMDT6I2AT2XkSXYBNMUNCdlo",
+  authDomain: "pickpoint-1c66c.firebaseapp.com",
+  projectId: "pickpoint-1c66c",
+  storageBucket: "pickpoint-1c66c.firebasestorage.app",
+  messagingSenderId: "757868898698",
+  appId: "1:757868898698:web:018cdd6bd56be3b2014073",
+  measurementId: "G-HF013PSPR3"
 };
 
 // رقم سري بسيط لوضع السواق (اتركه '' لو مش عايز رقم سري)
