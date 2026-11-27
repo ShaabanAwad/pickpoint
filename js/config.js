@@ -8,7 +8,7 @@ export const APP_NAME = 'PickPoint';
 // بيانات مشروع Firebase (من Firebase Console > Project settings > Your apps > Web app)
 // لو سبتها فاضية، التطبيق هيشتغل في "الوضع المحلي": البيانات بتتحفظ في المتصفح بس،
 // وينفع تجرّب بيه على اللاب بتابين (واحد سواق وواحد راكب) من غير إنترنت.
-const firebaseConfig = {
+export const FIREBASE_CONFIG = {
   apiKey: "AIzaSyCE4ugtemwxMDT6I2AT2XkSXYBNMUNCdlo",
   authDomain: "pickpoint-1c66c.firebaseapp.com",
   projectId: "pickpoint-1c66c",
